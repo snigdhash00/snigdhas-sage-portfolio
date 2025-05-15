@@ -99,4 +99,9 @@
   .animate-delay-500 {
     animation-delay: 500ms;
   }
+  
+  /* Dark background style for reference design */
+  .dark-bg {
+    @apply bg-[#0a192f] text-white;
+  }
 }
