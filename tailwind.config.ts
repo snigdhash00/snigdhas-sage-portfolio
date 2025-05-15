@@ -69,7 +69,6 @@ export default {
 					light: '#D4E4D0',
 					lighter: '#F1F8F0',
 					dark: '#96B892',
-					medium: '#8BA888', // Added the exact hex color requested
 				},
 				soft: {
 					white: '#F8FAF7',

@@ -1,6 +1,5 @@
 
 
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
@@ -45,7 +44,7 @@
   }
 
   body {
-    @apply bg-sage-medium text-white font-sans;
+    @apply bg-gradient-to-br from-soft-white to-sage-lighter text-dark font-sans;
   }
 
   .section-heading {
@@ -54,7 +53,7 @@
   
   .section-heading::after {
     content: '';
-    @apply absolute bottom-0 left-0 w-full h-[2px] bg-white -mb-1 transform scale-x-0 origin-left transition-transform duration-300;
+    @apply absolute bottom-0 left-0 w-full h-[2px] bg-sage -mb-1 transform scale-x-0 origin-left transition-transform duration-300;
   }
   
   .section-heading:hover::after {
@@ -62,12 +61,12 @@
   }
   
   .nav-link {
-    @apply relative px-1 py-1.5 text-white/80 hover:text-white transition-colors duration-300;
+    @apply relative px-1 py-1.5 text-dark/80 hover:text-dark transition-colors duration-300;
   }
   
   .nav-link::after {
     content: '';
-    @apply absolute bottom-0 left-0 w-full h-[1.5px] bg-white transform scale-x-0 origin-left transition-transform duration-300;
+    @apply absolute bottom-0 left-0 w-full h-[1.5px] bg-sage transform scale-x-0 origin-left transition-transform duration-300;
   }
   
   .nav-link:hover::after {
@@ -79,7 +78,7 @@
   }
   
   .tech-badge {
-    @apply bg-white/20 text-white px-2 py-0.5 rounded-full text-xs font-medium inline-block m-0.5 border border-white/30 transition-colors duration-200 hover:bg-white/30;
+    @apply bg-sage-lighter text-dark px-2 py-0.5 rounded-full text-xs font-medium inline-block m-0.5 border border-sage-light transition-colors duration-200 hover:bg-sage-light;
   }
 
   .animate-delay-100 {
@@ -107,5 +106,4 @@
     @apply bg-[#0a192f] text-white;
   }
 }
-
 
