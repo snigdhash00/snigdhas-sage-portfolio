@@ -27,21 +27,21 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-soft-white">
+    <div className="min-h-screen bg-gradient-to-br from-soft-white to-sage-lighter">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row">
           {/* Left sidebar - Fixed position on larger screens */}
           <div className="md:w-1/3 lg:w-1/4 md:fixed md:h-screen py-12 md:py-20">
             <div className="md:h-full flex flex-col justify-between">
               <div>
-                <h1 className="text-4xl md:text-5xl font-display font-bold mb-2">Snigdha</h1>
-                <h2 className="text-xl md:text-2xl font-display mb-8 text-dark/80">Front End Engineer</h2>
-                <p className="mb-12 pr-4 text-dark/80">
+                <h1 className="text-3xl md:text-4xl font-display font-bold mb-2">Snigdha</h1>
+                <h2 className="text-lg md:text-xl font-display mb-8 text-dark/80">Front End Engineer</h2>
+                <p className="mb-12 pr-4 text-dark/80 text-sm md:text-base">
                   I build accessible, pixel-perfect digital experiences for the web.
                 </p>
                 
                 <nav className="mb-12">
-                  <ul className="space-y-6">
+                  <ul className="space-y-5">
                     {[
                       { id: 'about', label: 'About' },
                       { id: 'experience', label: 'Experience' },
@@ -54,7 +54,7 @@ const Index = () => {
                           duration={500}
                           spy={true}
                           offset={-50}
-                          className={`nav-link text-lg relative cursor-pointer ${
+                          className={`nav-link text-base relative cursor-pointer ${
                             activeSection === item.id ? 'text-dark font-medium' : 'text-dark/60 hover:text-dark/80'
                           }`}
                         >
@@ -89,23 +89,23 @@ const Index = () => {
               {/* About Section */}
               <section id="about" className="py-16 md:py-20">
                 <div className="max-w-3xl">
-                  <p className="text-lg mb-6">
+                  <p className="text-base mb-5">
                     I'm a developer passionate about crafting accessible, pixel-perfect user interfaces that blend thoughtful design with robust engineering. My favorite work lies at the intersection of design and development, creating experiences that not only look great but are meticulously built for performance and usability.
                   </p>
                   
-                  <p className="text-lg mb-6">
+                  <p className="text-base mb-5">
                     Currently, I'm a Front-End Engineer specializing in accessibility. I contribute to the creation and maintenance of UI components, ensuring platforms meet web accessibility standards and best practices to deliver an inclusive user experience.
                   </p>
                   
-                  <p className="text-lg mb-8">
+                  <p className="text-base mb-6">
                     In my spare time, I'm usually reading, exploring new places, or working on personal coding projects to expand my skills.
                   </p>
                   
-                  <div className="mt-8">
-                    <h3 className="text-xl font-display font-semibold mb-4">Technologies I work with:</h3>
+                  <div className="mt-6">
+                    <h3 className="text-lg font-display font-semibold mb-3">Technologies I work with:</h3>
                     <div className="flex flex-wrap">
                       {["JavaScript", "TypeScript", "React", "HTML & CSS", "Next.js", "Tailwind CSS", "Node.js", "Git"].map((tech) => (
-                        <span key={tech} className="tech-badge">
+                        <span key={tech} className="tech-badge text-xs">
                           {tech}
                         </span>
                       ))}
@@ -115,28 +115,28 @@ const Index = () => {
               </section>
               
               {/* Experience Section */}
-              <section id="experience" className="py-16">
-                <div className="max-w-3xl space-y-16">
+              <section id="experience" className="py-14">
+                <div className="max-w-3xl space-y-14">
                   {/* Experience Item 1 */}
                   <div>
                     <div className="flex flex-col md:flex-row justify-between mb-2">
-                      <h3 className="text-xl font-display font-bold flex items-center">
+                      <h3 className="text-lg font-display font-bold flex items-center">
                         Senior Frontend Engineer
                         <a href="https://example.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center ml-2 text-sage hover:text-sage-dark">
                           <span className="mr-1">• TechCorp</span>
-                          <ArrowUpRight className="w-4 h-4" />
+                          <ArrowUpRight className="w-3 h-3" />
                         </a>
                       </h3>
-                      <span className="text-dark/70 text-sm mt-1 md:mt-0">2021 — Present</span>
+                      <span className="text-dark/70 text-xs mt-1 md:mt-0">2021 — Present</span>
                     </div>
                     
-                    <p className="mb-4">
+                    <p className="mb-3 text-sm">
                       Build and maintain critical components used across the product. Work closely with cross-functional teams, including developers, designers, and product managers, to implement and advocate for best practices in web accessibility.
                     </p>
                     
                     <div className="flex flex-wrap">
                       {["JavaScript", "TypeScript", "React", "Storybook"].map((tech) => (
-                        <span key={tech} className="tech-badge">
+                        <span key={tech} className="tech-badge text-xs">
                           {tech}
                         </span>
                       ))}
@@ -146,23 +146,23 @@ const Index = () => {
                   {/* Experience Item 2 */}
                   <div>
                     <div className="flex flex-col md:flex-row justify-between mb-2">
-                      <h3 className="text-xl font-display font-bold flex items-center">
+                      <h3 className="text-lg font-display font-bold flex items-center">
                         Lead Engineer
                         <a href="https://example.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center ml-2 text-sage hover:text-sage-dark">
                           <span className="mr-1">• WebSolutions</span>
-                          <ArrowUpRight className="w-4 h-4" />
+                          <ArrowUpRight className="w-3 h-3" />
                         </a>
                       </h3>
-                      <span className="text-dark/70 text-sm mt-1 md:mt-0">2018 — 2021</span>
+                      <span className="text-dark/70 text-xs mt-1 md:mt-0">2018 — 2021</span>
                     </div>
                     
-                    <p className="mb-4">
+                    <p className="mb-3 text-sm">
                       Built high-quality websites, design systems, and digital experiences for a diverse array of projects. Provided leadership within engineering department through close collaboration, knowledge sharing, and spearheading the development of internal tools.
                     </p>
                     
                     <div className="flex flex-wrap">
                       {["JavaScript", "TypeScript", "HTML & CSS", "React", "Next.js", "Node.js"].map((tech) => (
-                        <span key={tech} className="tech-badge">
+                        <span key={tech} className="tech-badge text-xs">
                           {tech}
                         </span>
                       ))}
@@ -172,23 +172,23 @@ const Index = () => {
                   {/* Experience Item 3 */}
                   <div>
                     <div className="flex flex-col md:flex-row justify-between mb-2">
-                      <h3 className="text-xl font-display font-bold flex items-center">
+                      <h3 className="text-lg font-display font-bold flex items-center">
                         UI Engineer
                         <a href="https://example.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center ml-2 text-sage hover:text-sage-dark">
                           <span className="mr-1">• DesignStudio</span>
-                          <ArrowUpRight className="w-4 h-4" />
+                          <ArrowUpRight className="w-3 h-3" />
                         </a>
                       </h3>
-                      <span className="text-dark/70 text-sm mt-1 md:mt-0">2017</span>
+                      <span className="text-dark/70 text-xs mt-1 md:mt-0">2017</span>
                     </div>
                     
-                    <p className="mb-4">
+                    <p className="mb-3 text-sm">
                       Developed and styled interactive web applications, including user interfaces for web applications and responsive designs.
                     </p>
                     
                     <div className="flex flex-wrap">
                       {["JavaScript", "HTML & CSS", "React"].map((tech) => (
-                        <span key={tech} className="tech-badge">
+                        <span key={tech} className="tech-badge text-xs">
                           {tech}
                         </span>
                       ))}
@@ -198,26 +198,26 @@ const Index = () => {
               </section>
               
               {/* Projects Section */}
-              <section id="projects" className="py-16">
-                <div className="max-w-3xl space-y-16">
+              <section id="projects" className="py-14">
+                <div className="max-w-3xl space-y-14">
                   {/* Project Item 1 */}
                   <div>
                     <div className="flex flex-col md:flex-row justify-between mb-2">
-                      <h3 className="text-xl font-display font-bold flex items-center">
+                      <h3 className="text-lg font-display font-bold flex items-center">
                         Portfolio Website
                         <a href="https://example.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center ml-2 text-sage hover:text-sage-dark">
-                          <ArrowUpRight className="w-4 h-4" />
+                          <ArrowUpRight className="w-3 h-3" />
                         </a>
                       </h3>
                     </div>
                     
-                    <p className="mb-4">
+                    <p className="mb-3 text-sm">
                       A personal portfolio website built with React and Tailwind CSS. Features smooth scrolling, responsive design, and a clean, modern interface.
                     </p>
                     
                     <div className="flex flex-wrap">
                       {["React", "Tailwind CSS", "Vite"].map((tech) => (
-                        <span key={tech} className="tech-badge">
+                        <span key={tech} className="tech-badge text-xs">
                           {tech}
                         </span>
                       ))}
@@ -227,21 +227,21 @@ const Index = () => {
                   {/* Project Item 2 */}
                   <div>
                     <div className="flex flex-col md:flex-row justify-between mb-2">
-                      <h3 className="text-xl font-display font-bold flex items-center">
+                      <h3 className="text-lg font-display font-bold flex items-center">
                         Task Management App
                         <a href="https://example.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center ml-2 text-sage hover:text-sage-dark">
-                          <ArrowUpRight className="w-4 h-4" />
+                          <ArrowUpRight className="w-3 h-3" />
                         </a>
                       </h3>
                     </div>
                     
-                    <p className="mb-4">
+                    <p className="mb-3 text-sm">
                       A web application for managing tasks and projects. Includes features like task categorization, due dates, and progress tracking.
                     </p>
                     
                     <div className="flex flex-wrap">
                       {["React", "TypeScript", "Firebase"].map((tech) => (
-                        <span key={tech} className="tech-badge">
+                        <span key={tech} className="tech-badge text-xs">
                           {tech}
                         </span>
                       ))}
@@ -251,21 +251,21 @@ const Index = () => {
                   {/* Project Item 3 */}
                   <div>
                     <div className="flex flex-col md:flex-row justify-between mb-2">
-                      <h3 className="text-xl font-display font-bold flex items-center">
+                      <h3 className="text-lg font-display font-bold flex items-center">
                         E-commerce Website
                         <a href="https://example.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center ml-2 text-sage hover:text-sage-dark">
-                          <ArrowUpRight className="w-4 h-4" />
+                          <ArrowUpRight className="w-3 h-3" />
                         </a>
                       </h3>
                     </div>
                     
-                    <p className="mb-4">
+                    <p className="mb-3 text-sm">
                       A fully responsive e-commerce website with product listings, cart functionality, and checkout process.
                     </p>
                     
                     <div className="flex flex-wrap">
                       {["Next.js", "Tailwind CSS", "Stripe API"].map((tech) => (
-                        <span key={tech} className="tech-badge">
+                        <span key={tech} className="tech-badge text-xs">
                           {tech}
                         </span>
                       ))}
@@ -275,25 +275,25 @@ const Index = () => {
               </section>
               
               {/* Footer */}
-              <footer className="py-10 border-t border-sage-light">
+              <footer className="py-8 border-t border-sage-light">
                 <div className="flex flex-col md:flex-row items-center justify-between">
                   <div className="mb-4 md:mb-0">
-                    <p className="text-dark/70">© {new Date().getFullYear()} Snigdha. All rights reserved.</p>
+                    <p className="text-dark/70 text-xs">© {new Date().getFullYear()} Snigdha. All rights reserved.</p>
                   </div>
                   
                   <div className="flex md:hidden space-x-6 mb-4">
                     <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="text-dark/70 hover:text-dark transition-colors">
-                      <Github className="w-5 h-5" />
+                      <Github className="w-4 h-4" />
                     </a>
                     <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-dark/70 hover:text-dark transition-colors">
-                      <Linkedin className="w-5 h-5" />
+                      <Linkedin className="w-4 h-4" />
                     </a>
                     <a href="mailto:contact@example.com" aria-label="Email" className="text-dark/70 hover:text-dark transition-colors">
-                      <Mail className="w-5 h-5" />
+                      <Mail className="w-4 h-4" />
                     </a>
                   </div>
                   
-                  <div className="text-sm text-dark/60">
+                  <div className="text-xs text-dark/60">
                     <p>Built with React & Tailwind CSS</p>
                   </div>
                 </div>
