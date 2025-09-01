@@ -31,7 +31,7 @@ const Index = () => {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row">
           {/* Left sidebar - Fixed position on larger screens */}
-          <div className="md:w-1/3 lg:w-1/4 md:fixed md:h-screen py-12 md:py-20">
+          <div className="md:w-[30%] lg:w-[30%] md:fixed md:h-screen py-12 md:py-20 bg-[#30361c]">
             <div className="md:h-full flex flex-col justify-between">
               <div>
                 <h1 className="text-3xl md:text-4xl font-display font-bold mb-2">Snigdha</h1>
@@ -84,7 +84,7 @@ const Index = () => {
           </div>
           
           {/* Right content - Scrollable content */}
-          <div className="md:w-2/3 lg:w-3/4 md:ml-auto">
+          <div className="md:w-[70%] lg:w-[70%] md:ml-[30%] bg-[#fefceb]">
             <main>
               {/* About Section */}
               <section id="about" className="py-16 md:py-20">
